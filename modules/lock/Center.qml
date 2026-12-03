@@ -1,11 +1,14 @@
-import "center"
 import QtQuick
 import QtQuick.Layouts
 import Quickshell
 import Caelestia.Config
 import qs.components
 import qs.services
+<<<<<<< HEAD
 import qs.components.images
+=======
+import qs.modules.lock.center
+>>>>>>> d88fc0a1e40e4387c951caabc9b3c21c17fe116a
 
 ColumnLayout {
     id: root
