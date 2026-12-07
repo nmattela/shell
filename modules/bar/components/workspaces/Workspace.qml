@@ -262,11 +262,8 @@ Item {
                     id: win
 
                     required property var modelData
-<<<<<<< HEAD
                     visible: Config.bar.workspaces.windowIconType === "category"
-=======
                     required property int index // Needed, LazyListView will fail to set it if it doesn't exist
->>>>>>> d88fc0a1e40e4387c951caabc9b3c21c17fe116a
 
                     grade: 0
                     horizontalAlignment: Text.AlignHCenter
