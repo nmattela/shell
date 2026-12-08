@@ -53,13 +53,6 @@ ColumnLayout {
         }
     }
 
-    CachingImage {
-        id: pfp
-
-        anchors.fill: parent
-        path: Quickshell.shellPath("assets/goon.jpg")
-    }
-
     PasswordInput {
         Layout.alignment: Qt.AlignHCenter
         centerScale: Math.max(0.8, root.centerScale)
